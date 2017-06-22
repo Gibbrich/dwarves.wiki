@@ -4,9 +4,9 @@ There are common used terms:
 Camera position on the game scene, at which it faces to North, South, West or East. In terms of Unity3D, Northward overview corresponds to Z-axis direction, Southward overview corresponds opposite to Z-axis direction, Eastward overview corresponds to X-axis direction and Westward overview corresponds opposite to X-axis direction.  
 <h4>Game type: </h4>
 <ul>
-  <li>_Kill'em'All_ - Defeat all of your opponents by killing them all. Scenario only.</li>
-  <li>_Mining resources_ - Collect as much of resources of certain type for the limited time. Scenario and Challenge.</li>
-  <li>_Quest_ - Complete a specific task. Scenario and Challenge.</li>
+  <li>Kill'em'All - Defeat all of your opponents by killing them all. Scenario only.</li>
+  <li>Mining resources - Collect as much of resources of certain type for the limited time. Scenario and Challenge.</li>
+  <li>Quest - Complete a specific task. Scenario and Challenge.</li>
 </ul>
 
 <h4>Scenario</h4>
