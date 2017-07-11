@@ -11,5 +11,3 @@ There are common used terms:
 Multyplayer game mode. Gameplay and objective depends on game type.
 <h4>Challenge</h4>
 Singleplayer game mode. Gameplay and objective depends on game type.
-<h4>Sectional view</h4>
-[[Overview|https://github.com/Gibbrich/dwarves/wiki/Dictionary#overview]] position, in which camera see only those tonnels and caves, which are in the same plane. 
